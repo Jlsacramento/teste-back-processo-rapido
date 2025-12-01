@@ -16,15 +16,15 @@ git clone <url-do-repositório>
 
 cd teste-back-processo-rapido
 
+Criar um arquivo .env a partir de uma copia do .env.example e configurar as variáveis de ambiente corretamente, projeto já segue com um exemplo.
+
+As variáveis são: (PORT, DATABASE_URL).
+
 Instalar as dependências
 `npm install`
 
 Gerar o prisma client
 `npx prisma generate`
-
-Criar um arquivo .env a partir de uma copia do .env.example e configurar as variáveis de ambiente corretamente, projeto já segue com um exemplo.
-
-As variáveis são: (PORT, DATABASE_URL).
 
 ## Rodar a aplicação
 
