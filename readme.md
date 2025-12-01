@@ -1,0 +1,29 @@
+# Processo Rápido API Teste
+
+API desenvolvida em processe seletivo para vaga de Desenvolvedor Full Stack Sênior.
+
+## Requisitos
+
+Para desenvolvimento é necessário apenas o nodejs junto com o npm instalado globalmente em seu ambiente.
+
+## Tecnologias Usadas
+
+Tecnologias e frameworks usados no projeto: Node.js, Express.js, Zod, Prisma, MongoDB.
+
+## Instalação
+
+git clone <url-do-repositório>
+cd teste-back-processo-rapido
+
+Instalar as dependências
+`npm install`
+
+Gerar o prisma client
+`npx prisma generate`
+
+Criar um arquivo .env a partir de uma copia do .env.example e configurar as variáveis de ambiente corretamente, projeto já segue com um exemplo.
+As variáveis são: (PORT, DATABASE_URL).
+
+## Rodar a aplicação
+
+`npm run dev`

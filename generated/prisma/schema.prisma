@@ -1,0 +1,19 @@
+generator client {
+  provider = "prisma-client-js"
+  output   = "../../generated/prisma"
+}
+
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
+model Student {
+  id             String   @id @default(auto()) @map("_id") @db.ObjectId
+  nome           String
+  email          String   @unique
+  dataNascimento DateTime
+  matricula      String   @unique
+
+  @@map("students")
+}
