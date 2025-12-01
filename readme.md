@@ -13,6 +13,7 @@ Tecnologias e frameworks usados no projeto: Node.js, Express.js, Zod, Prisma, Mo
 ## Instalação
 
 git clone <url-do-repositório>
+
 cd teste-back-processo-rapido
 
 Instalar as dependências
@@ -22,8 +23,15 @@ Gerar o prisma client
 `npx prisma generate`
 
 Criar um arquivo .env a partir de uma copia do .env.example e configurar as variáveis de ambiente corretamente, projeto já segue com um exemplo.
+
 As variáveis são: (PORT, DATABASE_URL).
 
 ## Rodar a aplicação
 
 `npm run dev`
+
+## Contrato de API
+
+Os contratos de API ficam em: `/restClient`.
+
+Pode ser utilizado através do plugin REST Client ou utilizar um programa externo como o Postman.
